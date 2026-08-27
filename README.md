@@ -43,7 +43,7 @@ Each script produces outputs the next one depends on. Run them in order.
 | Cold-start AUC | 0.9648 |
 | Compute savings | 76.1% |
 | Gain variance reduction | 31% |
-| Cumulative HbA1c improvement | −0.1397% |
+| Cumulative HbA1c improvement (↓ lower is better) | −0.1397% |
 | Patient acceptance rate | 62.4% |
 
 ## Background
