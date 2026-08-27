@@ -2,8 +2,6 @@
 
 I built this to answer a simple question: can the same AI architecture that personalizes student learning also personalize patient health interventions?
 
-Turns out — yes.
-
 AHOE started as a translation exercise. I had already published a system called ATS (Adaptive Tutoring Suite) that used Bayesian Knowledge Tracing, Thompson Sampling, and a confidence-gated feedback pipeline to personalize STEM education. Every component mapped cleanly to a health equivalent. Bayesian mastery estimation became metabolic risk tracking. Curriculum sequencing became intervention optimization. The teacher dashboard became a clinician dashboard.
 
 This repo contains the five Python scripts that validate the architecture on real data — NHANES 2017–2020, publicly available from the CDC, 15,560 patients across 10 clinical files.
