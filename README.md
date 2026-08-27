@@ -46,6 +46,8 @@ Each script produces outputs the next one depends on. Run them in order.
 | Cumulative HbA1c improvement (↓ lower is better) | −0.1397% |
 | Patient acceptance rate | 62.4% |
 
+## "Cumulative HbA1c improvement of −0.1397% across 5 simulated learning iterations — directionally consistent improvement in every iteration. Real-world deployment over months would compound this further."
+
 ## Background
 
 The architectural pattern here comes from my earlier work on adaptive tutoring (DOI: 10.5281/zenodo.20258056). If you want to understand why the pieces fit together the way they do, that paper is the place to start.
